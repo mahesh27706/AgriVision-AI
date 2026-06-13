@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env.local
+server/.env
+.tools/
+node-v*-win-x64.zip
+*-dev.*.log
+
+server/node_modules/
+client/node_modules/
+client/dist/
